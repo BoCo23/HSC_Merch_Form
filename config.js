@@ -83,8 +83,9 @@ const PRODUCTS = [
     description: "Soft 100% cotton tee.",
     sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
     sizeSurcharge: { "2XL": 1, "3XL": 1 },
+    image: "images/Front 2, White.jpg",
     colours: [
-      { name: "White", hex: "#ffffff" },
+      { name: "White", hex: "#ffffff", image: "Front 2, White.png"},
       { name: "Sport Grey", hex: "#cacaca" },
       { name: "Dark Heather", hex: "#454545" },
       { name: "Black", hex: "#000000" },
