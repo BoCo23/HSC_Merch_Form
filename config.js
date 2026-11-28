@@ -121,6 +121,7 @@ const PRODUCTS = [
     price: 8,
     description: "Printed Mug",
     sizes: ["330ml (11oz)", "440ml (15oz)"],
+    sizeSurcharge: {"440ml (15oz)": 4}
     colours: [
       { name: "11oz"},
       { name: "15oz"}
