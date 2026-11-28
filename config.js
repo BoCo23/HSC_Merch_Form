@@ -49,11 +49,11 @@ const CONFIG = {
 const PRODUCTS = [
   {
     id: "hoodie",
-    name: "Pullover Hoodie",
+    name: "Hoodie",
     price: 28,
-    description: "Heavyweight cotton blend, embroidered logo on the chest.",
+    description: "Heavyweight cotton blend, printed logo on the chest.",
     sizes: ["S", "M", "L", "XL", "2XL"],
-    sizeSurcharge: { "2XL": 2 },
+    sizeSurcharge: {},
     colours: [
       { name: "Black", hex: "#1a1a1a" },
       { name: "Navy", hex: "#1f2f54" },
@@ -77,7 +77,7 @@ const PRODUCTS = [
     ]
   },
   {
-    id: "tee",
+    id: "tshirt",
     name: "T-Shirt",
     price: 14,
     description: "Soft 100% cotton tee.",
@@ -85,12 +85,21 @@ const PRODUCTS = [
     sizeSurcharge: { "2XL": 1, "3XL": 1 },
     colours: [
       { name: "White", hex: "#ffffff" },
-      { name: "Black", hex: "#1a1a1a" },
-      { name: "Navy", hex: "#1f2f54" },
-      { name: "Red", hex: "#c0262d" },
-      { name: "Royal Blue", hex: "#2455c3" },
-      { name: "Sand", hex: "#d8c7a1" },
-      { name: "Forest", hex: "#2f5d3a" }
+      { name: "Sport Grey", hex: "#cacaca" },
+      { name: "Dark Heather", hex: "#454545" },
+      { name: "Black", hex: "#000000" },
+      { name: "Red", hex: "#c62a32" },
+      { name: "Dark Chocolate", hex: "#31221d" },
+      { name: "Sand", hex: "#dcd2be" },
+      { name: "Orange", hex: "#ea5f22" },
+      { name: "Gold", hex: "#ffb81c" },
+      { name: "Military Green", hex: "#62664c" },
+      { name: "Light Blue", hex: "#d6e6f7", sizes: ["S", "L", "XL", "2XL"] },
+      { name: "Royal", hex: "#084f97" },
+      { name: "Navy", hex: "#1a2237" },
+      { name: "Purple", hex: "#3c214e" },
+      { name: "Light Pink", hex: "#fee0eb" },
+      { name: "Azalea", hex: "#ef8fbc" }
     ]
   },
   {
