@@ -124,8 +124,8 @@ const PRODUCTS = [
     sizes: ["330ml (11oz)", "440ml (15oz)"],
     sizeSurcharge: {"440ml (15oz)": 4}
     colours: [
-      { name: "11oz"},
-      { name: "15oz"}
+      { name: "11oz", hex: "#ffffff"},
+      { name: "15oz", hex: "#ffffff"}
     ]
   }
 ];
