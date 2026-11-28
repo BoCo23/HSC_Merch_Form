@@ -64,16 +64,22 @@ const PRODUCTS = [
     ]
   },
   {
-    id: "zip",
+    id: "zipHoodie",
     name: "Zip Hoodie",
-    price: 32,
+    price: 46,
     description: "Full zip with front pockets.",
     sizes: ["S", "M", "L", "XL", "2XL"],
-    sizeSurcharge: { "2XL": 2 },
     colours: [
-      { name: "Black", hex: "#1a1a1a" },
-      { name: "Navy", hex: "#1f2f54" },
-      { name: "Grey", hex: "#9aa0a6" }
+      { name: "Arctic White", hex: "#f9f9f9", image: "images/zipHoodie/Front, Arctic White.jpg"},
+      { name: "Steel Grey", hex: "#6d6f6f", image: "images/zipHoodie/Front, Steel Grey.jpg" },
+      { name: "Heather Grey", hex: "#c6c7c8", image: "images/zipHoodie/Front, Heather Grey.jpg" },
+      { name: "Jet Black", hex: "#1d1e1b", image: "images/zipHoodie/Front, Jet Black.jpg" },
+      { name: "Fire Red", hex: "#c1103b", image: "images/zipHoodie/Front, Fire Red.jpg" },
+      { name: "Sun Yellow", hex: "#ffd900", image: "images/zipHoodie/Front, Sun Yellow.jpg" },
+      { name: "Kelly Green", hex: "#009a48", image: "images/zipHoodie/Front, Kelly Green.jpg" },
+      { name: "Bottle Green", hex: "#1a453a", image: "images/zipHoodie/Front, Bottle Green.jpg" },
+      { name: "Oxford Navy", hex: "#182a47", image: "images/zipHoodie/Front, Oxford Navy.jpg" },
+      { name: "Royal Blue", hex: "#003592", image: "images/zipHoodie/Front, Royal Blue.jpg" },
     ]
   },
   {
@@ -85,7 +91,7 @@ const PRODUCTS = [
     sizeSurcharge: { "2XL": 1, "3XL": 1 },
     image: "images/Front 2, White.jpg",
     colours: [
-      { name: "White", hex: "#ffffff", image: "Front 2, White.png"},
+      { name: "White", hex: "#ffffff", image: "images/Front 2, White.png"},
       { name: "Sport Grey", hex: "#cacaca" },
       { name: "Dark Heather", hex: "#454545" },
       { name: "Black", hex: "#000000" },
