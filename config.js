@@ -116,14 +116,14 @@ const PRODUCTS = [
     ]
   },
   {
-    id: "tote",
-    name: "Tote Bag",
+    id: "mug",
+    name: "Mug",
     price: 8,
-    description: "Sturdy canvas tote.",
-    sizes: ["One size"],
+    description: "Printed Mug",
+    sizes: ["330ml (11oz)", "440ml (15oz)"],
     colours: [
-      { name: "Natural", hex: "#e6dcc6" },
-      { name: "Black", hex: "#1a1a1a" }
+      { name: "11oz"},
+      { name: "15oz"}
     ]
   }
 ];
