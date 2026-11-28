@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merch order form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 id="shop-name"></h1>
+      <p id="intro" class="intro"></p>
+      <p id="notice" class="notice" hidden></p>
+      <p id="deadline" class="deadline" hidden></p>
+      <p id="demo" class="demo" hidden>Demo mode: orders are <strong>not</strong> being saved yet. Add your Apps Script URL in config.js (see README).</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <section id="products" class="products" aria-label="Products"></section>
+
+    <aside id="order" class="order-panel" aria-label="Your order">
+      <div id="order-form-wrap">
+        <h2>Your order</h2>
+        <p id="empty" class="empty">Nothing added yet. Choose a colour and enter quantities for each size.</p>
+        <ul id="lines" class="lines"></ul>
+        <div class="totals">
+          <span><span id="count">0</span> items</span>
+          <strong id="total">£0.00</strong>
+        </div>
+
+        <form id="order-form" novalidate>
+          <label>Name
+            <input type="text" name="name" autocomplete="name" required maxlength="100">
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required maxlength="150">
+          </label>
+          <label>Phone <span class="opt">(optional)</span>
+            <input type="tel" name="phone" autocomplete="tel" maxlength="40">
+          </label>
+          <label>Notes <span class="opt">(optional)</span>
+            <textarea name="notes" rows="3" maxlength="1000"></textarea>
+          </label>
+          <!-- Honeypot: real people never see or fill this in -->
+          <div class="hp" aria-hidden="true">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <p id="msg" class="msg" role="alert" hidden></p>
+          <button id="submit" type="submit" class="primary" disabled>Place order</button>
+        </form>
+      </div>
+
+      <div id="success" class="success" hidden>
+        <h2>Order received</h2>
+        <p>Your reference is <strong id="success-id"></strong>.</p>
+        <p id="success-note"></p>
+        <button id="again" type="button" class="secondary">Place another order</button>
+      </div>
+    </aside>
+  </main>
+
+  <a href="#order" id="bar" class="bar">
+    <span id="bar-text">No items yet</span>
+    <span>View order →</span>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
