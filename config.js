@@ -126,12 +126,12 @@ const PRODUCTS = [
     description: "60% cotton 40% acrylic Embroidered Hat.\n NOT GUARANTEED TO ARRIVE BEFORE CHRISTMAS ",
     sizes: ["One size"],
     colours: [
-      { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg" },
-      { name: "White", hex: "#ffffff", image: "images/hat/white.jpg" },
-      { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.jpg" },
-      { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.jpg" },
-      { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.jpg" },
-      { name: "Red", hex: "#c6142c", image: "images/hat/red.jpg" }
+      { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg", sizes: [] },
+      { name: "White", hex: "#ffffff", image: "images/hat/white.jpg", sizes: [] },
+      { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.jpg", sizes: [] },
+      { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.jpg", sizes: [] },
+      { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.jpg", sizes: [] },
+      { name: "Red", hex: "#c6142c", image: "images/hat/red.jpg", sizes: [] }
     ]
   },
   {
@@ -141,9 +141,9 @@ const PRODUCTS = [
     description: "100% cotton 6-panel Denim cap, Adjustable strap.\n NOT GUARANTEED TO ARRIVE BEFORE CHRISTMAS",
     sizes: ["One size"],
     colours: [
-      { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg" },
-      { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg" },
-      { name: "Blue", hex: "#668097", image: "images/cap/blue.jpg" }
+      { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg", sizes: [] },
+      { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg", sizes: [] },
+      { name: "Blue", hex: "#668097", image: "images/cap/blue.jpg", sizes: [] }
     ]
   },
   {
