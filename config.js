@@ -131,6 +131,7 @@ const PRODUCTS = [
       { name: "White", hex: "#ffffff"}
     ]
   },
+  /*
   {
     id: "hat",
     name: "Hat",
@@ -158,9 +159,10 @@ const PRODUCTS = [
       { name: "Blue", hex: "#668097", image: "images/cap/blue.jpg", sizes: [] }
     ]
   },
+  */
   {
     id: "comingSoon",
-    name: "More Coming Soon...",
+    name: "Hats and Caps available in 2027",
     price: 0,
     description: "",
     sizes: [],
