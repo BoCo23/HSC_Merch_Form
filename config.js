@@ -8,7 +8,7 @@
 const CONFIG = {
   shopName: "Huddersfield Sailing Club Merch Order Form",
   intro: "Pick a colour, then enter how many of each size you want. Your order builds up on the right.",
-  notice: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
+  notice: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.\nMonthly orders will ",
   currency: "£",
 
   // Paste your Google Apps Script Web App URL here (README step 3).
@@ -161,7 +161,7 @@ const PRODUCTS = [
     price: 0,
     description: "",
     sizes: [],
-    image: "images/comingSoon/comingSoon.jpg",
+    image: "images/comingSoon/comingSoon.png",
     colours: [
       {}
     ]
