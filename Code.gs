@@ -5,10 +5,10 @@
  */
 
 // ---------- Settings ----------
-const SHOP_NAME = 'Club Merch';
+const SHOP_NAME = 'Huddersfield Sailing Club Merch';
 const CURRENCY = '£';
 const SEND_CONFIRMATION_EMAIL = true;  // email the customer a copy of their order
-const NOTIFY_EMAIL = '';               // optional: your email, to get a message for every new order
+const NOTIFY_EMAIL = 'hscmerch@gmail.com';               // optional: your email, to get a message for every new order
 const DEADLINE = '';                   // optional, e.g. '2026-12-20T23:59:00+00:00'. Empty = no deadline
 
 const SHEET_NAME = 'Orders';
@@ -18,7 +18,7 @@ const MAX_QTY = 99;
 
 const HEADERS = [
   'Order ID', 'Timestamp', 'Name', 'Email', 'Phone', 'Notes',
-  'Product', 'Colour', 'Size', 'Qty', 'Unit price', 'Line total', 'Order total'
+  'Product', 'Colour', 'Size', 'Qty', 'Unit price', 'Line total', 'Order total', 'Address'
 ];
 
 // ---------- Web app entry points ----------
@@ -43,6 +43,7 @@ function doPost(e) {
     const email = clean_(data.email, 150);
     const phone = clean_(data.phone, 40);
     const notes = clean_(data.notes, 1000);
+    const address = clean_(data.address, 300);
     if (!name) throw new Error('Please enter your name.');
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error('Please enter a valid email address.');
 
@@ -72,14 +73,14 @@ function doPost(e) {
     // Order total only on the first row of each order, so summing the column gives the right figure
     const rows = lines.map(function (l, i) {
       return [orderId, now, name, email, phone, notes, l.product, l.colour, l.size,
-              l.qty, l.unit, l.qty * l.unit, i === 0 ? orderTotal : ''];
+              l.qty, l.unit, l.qty * l.unit, i === 0 ? orderTotal : '', address];
     });
     sheet.getRange(sheet.getLastRow() + 1, 1, rows.length, HEADERS.length).setValues(rows);
     SpreadsheetApp.flush();
 
     // An email problem should never lose the order
     try {
-      sendEmails_(orderId, name, email, lines, orderTotal, notes);
+      sendEmails_(orderId, name, email, lines, orderTotal, notes, address);
     } catch (mailErr) {
       console.error('Email failed: ' + mailErr);
     }
@@ -110,7 +111,7 @@ function nextOrderId_() {
   const props = PropertiesService.getScriptProperties();
   const n = Number(props.getProperty('orderCounter') || 0) + 1;
   props.setProperty('orderCounter', String(n));
-  return 'ORD-' + ('000' + n).slice(-4);
+  return 'HSC-' + ('000' + n).slice(-4);
 }
 
 function getOrdersSheet_() {
@@ -124,7 +125,12 @@ function getOrdersSheet_() {
     sheet.getRange('C:I').setNumberFormat('@');
     sheet.getRange('B:B').setNumberFormat('dd/mm/yyyy hh:mm');
     sheet.getRange('K:M').setNumberFormat('0.00');
+    sheet.getRange('N:N').setNumberFormat('@');
     createSummarySheet_(ss);
+  } else if (sheet.getRange(1, HEADERS.length).getValue() !== 'Address') {
+    // Existing sheet from before the address box was added: add the new column heading
+    sheet.getRange(1, HEADERS.length).setValue('Address').setFontWeight('bold');
+    sheet.getRange('N:N').setNumberFormat('@');
   }
   return sheet;
 }
@@ -140,13 +146,14 @@ function createSummarySheet_(ss) {
   );
 }
 
-function sendEmails_(orderId, name, email, lines, total, notes) {
+function sendEmails_(orderId, name, email, lines, total, notes, address) {
   const list = lines.map(function (l) {
     return '- ' + l.qty + ' x ' + l.product + ' (' + l.colour + ', ' + l.size + ')  ' + CURRENCY + (l.qty * l.unit).toFixed(2);
   }).join('\n');
 
   const body = 'Hi ' + name + ',\n\nThanks for your order. Here is a copy for your records.\n\n' +
     'Reference: ' + orderId + '\n\n' + list + '\n\nTotal: ' + CURRENCY + total.toFixed(2) + '\n' +
+    (address ? '\nAddress: ' + address + '\n' : '') +
     (notes ? '\nYour notes: ' + notes + '\n' : '') +
     '\nPlease keep this email in case you need to get in touch about your order.';
 
@@ -159,7 +166,7 @@ function sendEmails_(orderId, name, email, lines, total, notes) {
     MailApp.sendEmail({
       to: NOTIFY_EMAIL,
       subject: 'New order ' + orderId + ' from ' + name,
-      body: 'From: ' + name + ' <' + email + '>\n\n' + list + '\n\nTotal: ' + CURRENCY + total.toFixed(2) + (notes ? '\n\nNotes: ' + notes : ''),
+      body: 'From: ' + name + ' <' + email + '>\n\n' + list + '\n\nTotal: ' + CURRENCY + total.toFixed(2) + (address ? '\n\nAddress: ' + address : '') + (notes ? '\n\nNotes: ' + notes : ''),
       replyTo: email
     });
   }

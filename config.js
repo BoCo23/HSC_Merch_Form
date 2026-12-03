@@ -19,6 +19,9 @@ const CONFIG = {
   // Example: "2026-12-20T23:59:00"
   deadline: null,
 
+  address: "required",          // or "optional", or "off"
+  addressLabel: "Delivery address",
+
   // Largest quantity allowed for one product/colour/size line.
   maxQtyPerLine: 50,
 

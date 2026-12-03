@@ -243,8 +243,12 @@
     if (!name) return showMsg("Please enter your name.");
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return showMsg("Please enter a valid email address.");
 
+    const address = String(fd.get("address") || "").trim();
+    if (CONFIG.address === "required" && !address) return showMsg("Please enter your address.");
+
     const total = lines.reduce((t, l) => t + l.qty * l.unit, 0);
     const payload = {
+      address: CONFIG.address === "off" ? "" : address,
       name: name,
       email: email,
       phone: String(fd.get("phone") || "").trim(),
@@ -331,6 +335,11 @@
     $("#notice").hidden = false;
   }
   $("#demo").hidden = !demoMode;
+  if (CONFIG.address !== "off") {
+    $("#address-wrap").hidden = false;
+    $("#address-label").innerHTML = esc(CONFIG.addressLabel || "Address") +
+      (CONFIG.address === "required" ? "" : ' <span class="opt">(optional)</span>');
+  }
   setupDeadline();
   renderProducts();
   renderBasket();
