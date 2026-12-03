@@ -64,7 +64,7 @@ const PRODUCTS = [
       { name: "Orange", hex: "#ea5f22", image: "images/tshirt/Front 2, Orange.jpg" },
       { name: "Gold", hex: "#ffb81c", image: "images/tshirt/Front 2, Gold.jpg" },
       { name: "Military Green", hex: "#62664c", image: "images/tshirt/Front 2, Military Green.jpg" },
-      { name: "Light Blue", hex: "#d6e6f7",, image: "images/tshirt/Front 2, Light Blue.jpg" sizes: ["S", "L", "XL", "2XL"] },
+      { name: "Light Blue", hex: "#d6e6f7", image: "images/tshirt/Front 2, Light Blue.jpg", sizes: ["S", "L", "XL", "2XL"] },
       { name: "Royal", hex: "#084f97", image: "images/tshirt/Front 2, Royal.jpg" },
       { name: "Navy", hex: "#1a2237", image: "images/tshirt/Front 2, Navy.jpg" },
       { name: "Purple", hex: "#3c214e", image: "images/tshirt/Front 2, Purple.jpg" },
