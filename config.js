@@ -45,15 +45,13 @@ const CONFIG = {
 //                - sizes optionally limits that colour to some sizes
 //                  (the others show as "Not available")
 //
-//  Tip: 350 variations is no problem, because customers only ever
-//  see one product and one colour at a time.
 // ------------------------------------------------------------
 
 const PRODUCTS = [
 {
     id: "tshirt",
     name: "T-Shirt",
-    price: 15,
+    price: 15, // £11.89
     description: "100% cotton DTG printed T-Shirt.",
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/tshirtSizeGuide.jpg",
@@ -79,7 +77,7 @@ const PRODUCTS = [
   {
     id: "hoodie",
     name: "Hoodie",
-    price: 28,
+    price: 35, // £31.34
     description: "80% cotton 20% polyester DTG printed Hoodie.",
     sizes: ["XS","S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/hoodieSizeGuide.jpg",
@@ -105,7 +103,7 @@ const PRODUCTS = [
   {
     id: "zipHoodie",
     name: "Zip Hoodie",
-    price: 35,
+    price: 42, // £39.41
     description: "80% cotton 20% polyester DTG printed Zip Hoodie.",
     sizes: ["S", "M", "L", "XL", "2XL"],
     colours: [
@@ -124,8 +122,8 @@ const PRODUCTS = [
   {
     id: "hat",
     name: "Hat",
-    price: 18,
-    description: "60% cotton 40% acrylic Embroidered Hat.",
+    price: 18,// check these!!!! £19.21
+    description: "60% cotton 40% acrylic Embroidered Hat.\n NOT GUARANTEED TO ARRIVE BEFORE CHRISTMAS ",
     sizes: ["One size"],
     colours: [
       { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg" },
@@ -139,8 +137,8 @@ const PRODUCTS = [
   {
     id: "cap",
     name: "Cap",
-    price: 20,
-    description: "100% cotton 6-panel Denim cap, Adjustable strap.",
+    price: 25,  // £21.59
+    description: "100% cotton 6-panel Denim cap, Adjustable strap.\n NOT GUARANTEED TO ARRIVE BEFORE CHRISTMAS",
     sizes: ["One size"],
     colours: [
       { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg" },
@@ -151,10 +149,10 @@ const PRODUCTS = [
   {
     id: "mug",
     name: "Mug",
-    price: 8.50,
+    price: 10, // £8.50
     description: "Printed Mug",
     sizes: ["330ml (11oz)", "440ml (15oz)"],
-    sizeSurcharge: {"440ml (15oz)": 3.5},
+    sizeSurcharge: {"440ml (15oz)": 3},  // £11.41
     image: "images/mug/mug.jpg",
     colours: [
       { name: "White", hex: "#ffffff"}
