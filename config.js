@@ -6,9 +6,9 @@
 // ============================================================
 
 const CONFIG = {
-  shopName: "Club Merch Order 2026",
+  shopName: "Huddersfield Sailing Club Merch Order Form",
   intro: "Pick a colour, then enter how many of each size you want. Your order builds up on the right.",
-  notice: "Payment and collection details will be emailed after you order.",
+  notice: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received",
   currency: "£",
 
   // Paste your Google Apps Script Web App URL here (README step 3).
@@ -113,7 +113,7 @@ const PRODUCTS = [
       { name: "Kelly Green", hex: "#009a48", image: "images/zipHoodie/Front, Kelly Green.jpg" },
       { name: "Bottle Green", hex: "#1a453a", image: "images/zipHoodie/Front, Bottle Green.jpg" },
       { name: "Oxford Navy", hex: "#182a47", image: "images/zipHoodie/Front, Oxford Navy.jpg" },
-      { name: "Royal Blue", hex: "#003592", image: "images/zipHoodie/Front, Royal Blue.jpg" },
+      { name: "Royal Blue", hex: "#003592", image: "images/zipHoodie/Front, Royal Blue.jpg" }
     ]
   },
   {
@@ -150,7 +150,7 @@ const PRODUCTS = [
     description: "Printed Mug",
     sizes: ["330ml (11oz)", "440ml (15oz)"],
     sizeSurcharge: {"440ml (15oz)": 3.5},
-    image: "images/mug/mug.jpg"
+    image: "images/mug/mug.jpg",
     colours: [
       { name: "White", hex: "#ffffff"}
     ]
