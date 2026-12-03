@@ -13,7 +13,7 @@ const CONFIG = {
 
   // Paste your Google Apps Script Web App URL here (README step 3).
   // While this still says PASTE_YOUR..., the site runs in demo mode and nothing is saved.
-  scriptUrl: "https://script.google.com/macros/s/AKfycbwDHGyPGDH8ZVkmOdyH48XjhDbYfeCLEycJ9qsq98_yLFBwcVHEZqu_Ir3v2j3z5XiU/exec",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbyhrvdzvQu2AzJrVpBgNtGMMZg_3Wb9cPLcuv7TFzTFxg-yVAEK13l393u19ZO0VChS/exec",
 
   // Optional closing time, in the visitor's local time. Use null for no deadline.
   // Example: "2026-12-20T23:59:00"
