@@ -10,6 +10,7 @@ const CURRENCY = '£';
 const SEND_CONFIRMATION_EMAIL = true;  // email the customer a copy of their order
 const NOTIFY_EMAIL = 'hscmerch@gmail.com';               // optional: your email, to get a message for every new order
 const DEADLINE = '';                   // optional, e.g. '2026-12-20T23:59:00+00:00'. Empty = no deadline
+const PAYMENT_DETAILS = 'To pay, please transfer the total to:\nSort code: 00-00-00\nAccount number: 12345678\nAccount name: Your Club Name';
 
 const SHEET_NAME = 'Orders';
 const SUMMARY_SHEET_NAME = 'Supplier totals';
@@ -155,6 +156,7 @@ function sendEmails_(orderId, name, email, lines, total, notes, address) {
     'Reference: ' + orderId + '\n\n' + list + '\n\nTotal: ' + CURRENCY + total.toFixed(2) + '\n' +
     (address ? '\nAddress: ' + address + '\n' : '') +
     (notes ? '\nYour notes: ' + notes + '\n' : '') +
+    (PAYMENT_DETAILS ? '\n' + PAYMENT_DETAILS + '\nReference: ' + orderId + '\n' : '') +
     '\nPlease keep this email in case you need to get in touch about your order.';
 
   if (SEND_CONFIRMATION_EMAIL) {
