@@ -150,7 +150,7 @@ const PRODUCTS = [
     id: "cap",
     name: "Cap",
     price: 25,  // £21.59
-    description: "100% cotton 6-panel Denim cap, Adjustable strap.\n COMING IN 2027",
+    description: "100% cotton 6-panel cap, Adjustable strap.\n COMING IN 2027",
     sizes: ["One size"],
     colours: [
       { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg", sizes: [] },
