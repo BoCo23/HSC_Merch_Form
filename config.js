@@ -154,5 +154,16 @@ const PRODUCTS = [
     colours: [
       { name: "White", hex: "#ffffff"}
     ]
+  },
+  {
+    id: "comingSoon",
+    name: "More Coming Soon...",
+    price: 0,
+    description: "",
+    sizes: [],
+    image: "images/comingSoon/comingSoon.jpg",
+    colours: [
+      {}
+    ]
   }
 ];
