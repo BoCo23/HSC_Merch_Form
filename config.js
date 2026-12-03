@@ -7,8 +7,8 @@
 
 const CONFIG = {
   shopName: "Huddersfield Sailing Club Merch Order Form",
-  intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.\nMonthly orders will be placed on the 10th of every month",
-  notice: "Order by the 10th December to receive your order before christmas ",
+  intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
+  notice: "Order by the 10th December to receive your order before Christmas ",
   currency: "£",
 
   // Paste your Google Apps Script Web App URL here (README step 3).
