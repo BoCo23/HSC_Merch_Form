@@ -52,7 +52,8 @@ const PRODUCTS = [
     name: "T-Shirt",
     price: 15,
     description: "100% cotton DTF printed T-Shirt.",
-    sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    image: "images/tshirt/Front 2, Black.jpg",
     colours: [
       { name: "White", hex: "#ffffff", image: "images/tshirt/Front 2, White.jpg"},
       { name: "Sport Grey", hex: "#cacaca", image: "images/tshirt/Front 2, Sport Grey.jpg" },
@@ -78,6 +79,7 @@ const PRODUCTS = [
     price: 28,
     description: "80% cotton 20% polyester DTF printed Hoodie.",
     sizes: ["XS","S", "M", "L", "XL", "2XL"],
+    image: "images/hoodie/Front, Jet Black.jpg",
     colours: [
       { name: "Arctic White", hex: "#f9f9f9", image: "images/hoodie/Front, Arctic White.jpg"},
       { name: "Heather Grey", hex: "#c6c7c8", image: "images/zipHoodie/Front, Heather Grey.jpg" },
@@ -103,6 +105,7 @@ const PRODUCTS = [
     price: 35,
     description: "80% cotton 20% polyester DTF printed Zip Hoodie.",
     sizes: ["S", "M", "L", "XL", "2XL"],
+    image: "images/zipHoodie/Front, Jet Black.jpg",
     colours: [
       { name: "Arctic White", hex: "#f9f9f9", image: "images/zipHoodie/Front, Arctic White.jpg"},
       { name: "Steel Grey", hex: "#6d6f6f", image: "images/zipHoodie/Front, Steel Grey.jpg" },
@@ -122,6 +125,7 @@ const PRODUCTS = [
     price: 18,
     description: "60% cotton 40% acrylic Embroidered Hat.",
     sizes: ["One size"],
+    image: "images/hat/darkNavy.jpg",
     colours: [
       { name: "White", hex: "#ffffff", image: "images/hat/white.jpg" },
       { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.jpg" },
@@ -137,6 +141,7 @@ const PRODUCTS = [
     price: 20,
     description: "100% cotton 6-panel Denim cap, Adjustable strap.",
     sizes: ["One size"],
+    image: "images/cap/black.jpg.jpg",
     colours: [
       { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg" },
       { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg" },
