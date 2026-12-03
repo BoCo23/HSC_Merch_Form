@@ -10,7 +10,7 @@ const CURRENCY = '£';
 const SEND_CONFIRMATION_EMAIL = true;  // email the customer a copy of their order
 const NOTIFY_EMAIL = 'hscmerch@gmail.com';               // optional: your email, to get a message for every new order
 const DEADLINE = '';                   // optional, e.g. '2026-12-20T23:59:00+00:00'. Empty = no deadline
-const PAYMENT_DETAILS = 'To pay, please transfer the total to:\nSort code: 00-00-00\nAccount number: 12345678\nAccount name: Your Club Name';
+const PAYMENT_DETAILS = 'To pay, please transfer the total to:\nSort code: 05-04-67\nAccount number: 40546097\nAccount name: HSC';
 
 const SHEET_NAME = 'Orders';
 const SUMMARY_SHEET_NAME = 'Supplier totals';
@@ -152,7 +152,7 @@ function sendEmails_(orderId, name, email, lines, total, notes, address) {
     return '- ' + l.qty + ' x ' + l.product + ' (' + l.colour + ', ' + l.size + ')  ' + CURRENCY + (l.qty * l.unit).toFixed(2);
   }).join('\n');
 
-  const body = 'Hi ' + name + ',\n\nThanks for your order. Here is a copy for your records.\n\n' +
+  const body = 'Hi ' + name + ',\n\nThank You for your order. Here is a copy for your records.\n\n' +
     'Reference: ' + orderId + '\n\n' + list + '\n\nTotal: ' + CURRENCY + total.toFixed(2) + '\n' +
     (address ? '\nAddress: ' + address + '\n' : '') +
     (notes ? '\nYour notes: ' + notes + '\n' : '') +

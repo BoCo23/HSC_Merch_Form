@@ -54,7 +54,7 @@ const PRODUCTS = [
     id: "tshirt",
     name: "T-Shirt",
     price: 15,
-    description: "100% cotton DTF printed T-Shirt.",
+    description: "100% cotton DTG printed T-Shirt.",
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/tshirtSizeGuide.jpg",
     colours: [
@@ -80,7 +80,7 @@ const PRODUCTS = [
     id: "hoodie",
     name: "Hoodie",
     price: 28,
-    description: "80% cotton 20% polyester DTF printed Hoodie.",
+    description: "80% cotton 20% polyester DTG printed Hoodie.",
     sizes: ["XS","S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/hoodieSizeGuide.jpg",
     colours: [
@@ -106,7 +106,7 @@ const PRODUCTS = [
     id: "zipHoodie",
     name: "Zip Hoodie",
     price: 35,
-    description: "80% cotton 20% polyester DTF printed Zip Hoodie.",
+    description: "80% cotton 20% polyester DTG printed Zip Hoodie.",
     sizes: ["S", "M", "L", "XL", "2XL"],
     colours: [
       { name: "Jet Black", hex: "#1d1e1b", image: "images/zipHoodie/Front, Jet Black.jpg" },
