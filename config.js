@@ -53,12 +53,11 @@ const PRODUCTS = [
     price: 15,
     description: "100% cotton DTF printed T-Shirt.",
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    image: "images/tshirt/Front 2, Black.jpg",
     colours: [
+      { name: "Black", hex: "#000000", image: "images/tshirt/Front 2, Black.jpg" },
       { name: "White", hex: "#ffffff", image: "images/tshirt/Front 2, White.jpg"},
       { name: "Sport Grey", hex: "#cacaca", image: "images/tshirt/Front 2, Sport Grey.jpg" },
       { name: "Dark Heather", hex: "#454545", image: "images/tshirt/Front 2, Dark Heather.jpg" },
-      { name: "Black", hex: "#000000", image: "images/tshirt/Front 2, Black.jpg" },
       { name: "Red", hex: "#c62a32", image: "images/tshirt/Front 2, Red.jpg" },
       { name: "Dark Chocolate", hex: "#31221d", image: "images/tshirt/Front 2, Dark Chocolate.jpg" },
       { name: "Sand", hex: "#dcd2be", image: "images/tshirt/Front 2, Sand.jpg" },
@@ -79,11 +78,10 @@ const PRODUCTS = [
     price: 28,
     description: "80% cotton 20% polyester DTF printed Hoodie.",
     sizes: ["XS","S", "M", "L", "XL", "2XL"],
-    image: "images/hoodie/Front, Jet Black.jpg",
     colours: [
+      { name: "Jet Black", hex: "#1d1e1b", image: "images/hoodie/Front, Jet Black.jpg" },
       { name: "Arctic White", hex: "#f9f9f9", image: "images/hoodie/Front, Arctic White.jpg"},
       { name: "Heather Grey", hex: "#c6c7c8", image: "images/hoodie/Front, Heather Grey.jpg" },
-      { name: "Jet Black", hex: "#1d1e1b", image: "images/hoodie/Front, Jet Black.jpg" },
       { name: "Fire Red", hex: "#c1103b", image: "images/hoodie/Front, Fire Red.jpg" },
       { name: "Caramel Toffee", hex: "#7c573a", image: "images/hoodie/Front, Caramel Toffee.jpg" },
       { name: "Pumpkin Pie", hex: "#e28016", image: "images/hoodie/Front, Pumpkin Pie.jpg" },
@@ -105,12 +103,11 @@ const PRODUCTS = [
     price: 35,
     description: "80% cotton 20% polyester DTF printed Zip Hoodie.",
     sizes: ["S", "M", "L", "XL", "2XL"],
-    image: "images/zipHoodie/Front, Jet Black.jpg",
     colours: [
+      { name: "Jet Black", hex: "#1d1e1b", image: "images/zipHoodie/Front, Jet Black.jpg" },
       { name: "Arctic White", hex: "#f9f9f9", image: "images/zipHoodie/Front, Arctic White.jpg"},
       { name: "Steel Grey", hex: "#6d6f6f", image: "images/zipHoodie/Front, Steel Grey.jpg" },
       { name: "Heather Grey", hex: "#c6c7c8", image: "images/zipHoodie/Front, Heather Grey.jpg" },
-      { name: "Jet Black", hex: "#1d1e1b", image: "images/zipHoodie/Front, Jet Black.jpg" },
       { name: "Fire Red", hex: "#c1103b", image: "images/zipHoodie/Front, Fire Red.jpg" },
       { name: "Sun Yellow", hex: "#ffd900", image: "images/zipHoodie/Front, Sun Yellow.jpg" },
       { name: "Kelly Green", hex: "#009a48", image: "images/zipHoodie/Front, Kelly Green.jpg" },
@@ -125,13 +122,12 @@ const PRODUCTS = [
     price: 18,
     description: "60% cotton 40% acrylic Embroidered Hat.",
     sizes: ["One size"],
-    image: "images/hat/darkNavy.jpg",
     colours: [
+      { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg" },
       { name: "White", hex: "#ffffff", image: "images/hat/white.jpg" },
       { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.jpg" },
       { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.jpg" },
       { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.jpg" },
-      { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg" },
       { name: "Red", hex: "#c6142c", image: "images/hat/red.jpg" }
     ]
   },
@@ -141,7 +137,6 @@ const PRODUCTS = [
     price: 20,
     description: "100% cotton 6-panel Denim cap, Adjustable strap.",
     sizes: ["One size"],
-    image: "images/cap/black.jpg.jpg",
     colours: [
       { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg" },
       { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg" },
