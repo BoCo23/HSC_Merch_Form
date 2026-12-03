@@ -8,7 +8,7 @@
 const CONFIG = {
   shopName: "Huddersfield Sailing Club Merch Order Form",
   intro: "Pick a colour, then enter how many of each size you want. Your order builds up on the right.",
-  notice: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received",
+  notice: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
   currency: "£",
 
   // Paste your Google Apps Script Web App URL here (README step 3).
@@ -123,12 +123,12 @@ const PRODUCTS = [
     description: "60% cotton 40% acrylic Embroidered Hat.",
     sizes: ["One size"],
     colours: [
-      { name: "White", hex: "#ffffff", image: "images/hat/white.png" },
-      { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.png" },
-      { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.png" },
-      { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.png" },
-      { name: "Black", hex: "#1a1616", image: "images/hat/black.png" },
-      { name: "Red", hex: "#c6142c", image: "images/hat/red.png" }
+      { name: "White", hex: "#ffffff", image: "images/hat/white.jpg" },
+      { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.jpg" },
+      { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.jpg" },
+      { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.jpg" },
+      { name: "Black", hex: "#1a1616", image: "images/hat/black.jpg" },
+      { name: "Red", hex: "#c6142c", image: "images/hat/red.jpg" }
     ]
   },
   {
@@ -138,9 +138,9 @@ const PRODUCTS = [
     description: "100% cotton 6-panel Denim cap, Adjustable strap.",
     sizes: ["One size"],
     colours: [
-      { name: "Black", hex: "#1a1616", image: "images/cap/black.png" },
-      { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.png" },
-      { name: "Blue", hex: "#668097", image: "images/cap/blue.png" }
+      { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg" },
+      { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg" },
+      { name: "Blue", hex: "#668097", image: "images/cap/blue.jpg" }
     ]
   },
   {

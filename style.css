@@ -108,3 +108,5 @@ form input:focus, form textarea:focus { outline: 2px solid var(--accent); border
     padding: 14px 18px; background: var(--accent); color: var(--accent-text); text-decoration: none; font-weight: 700;
   }
 }
+
+.media img { border: 10px solid var(--bg); }
