@@ -47,27 +47,61 @@ const CONFIG = {
 // ------------------------------------------------------------
 
 const PRODUCTS = [
+{
+    id: "tshirt",
+    name: "T-Shirt",
+    price: 15,
+    description: "100% cotton DTF printed T-Shirt.",
+    sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
+    colours: [
+      { name: "White", hex: "#ffffff", image: "images/tshirt/Front 2, White.jpg"},
+      { name: "Sport Grey", hex: "#cacaca", image: "images/tshirt/Front 2, Sport Grey.jpg" },
+      { name: "Dark Heather", hex: "#454545", image: "images/tshirt/Front 2, Dark Heather.jpg" },
+      { name: "Black", hex: "#000000", image: "images/tshirt/Front 2, Black.jpg" },
+      { name: "Red", hex: "#c62a32", image: "images/tshirt/Front 2, Red.jpg" },
+      { name: "Dark Chocolate", hex: "#31221d", image: "images/tshirt/Front 2, Dark Chocolate.jpg" },
+      { name: "Sand", hex: "#dcd2be", image: "images/tshirt/Front 2, Sand.jpg" },
+      { name: "Orange", hex: "#ea5f22", image: "images/tshirt/Front 2, Orange.jpg" },
+      { name: "Gold", hex: "#ffb81c", image: "images/tshirt/Front 2, Gold.jpg" },
+      { name: "Military Green", hex: "#62664c", image: "images/tshirt/Front 2, Military Green.jpg" },
+      { name: "Light Blue", hex: "#d6e6f7",, image: "images/tshirt/Front 2, Light Blue.jpg" sizes: ["S", "L", "XL", "2XL"] },
+      { name: "Royal", hex: "#084f97", image: "images/tshirt/Front 2, Royal.jpg" },
+      { name: "Navy", hex: "#1a2237", image: "images/tshirt/Front 2, Navy.jpg" },
+      { name: "Purple", hex: "#3c214e", image: "images/tshirt/Front 2, Purple.jpg" },
+      { name: "Light Pink", hex: "#fee0eb", image: "images/tshirt/Front 2, Light Pink.jpg" },
+      { name: "Azalea", hex: "#ef8fbc", image: "images/tshirt/Front 2, Azalea.jpg" }
+    ]
+  },
   {
     id: "hoodie",
     name: "Hoodie",
     price: 28,
-    description: "Heavyweight cotton blend, printed logo on the chest.",
-    sizes: ["S", "M", "L", "XL", "2XL"],
-    sizeSurcharge: {},
+    description: "80% cotton 20% polyester DTF printed Hoodie.",
+    sizes: ["XS","S", "M", "L", "XL", "2XL"],
     colours: [
-      { name: "Black", hex: "#1a1a1a" },
-      { name: "Navy", hex: "#1f2f54" },
-      { name: "Grey", hex: "#9aa0a6" },
-      { name: "Forest", hex: "#2f5d3a" },
-      { name: "Burgundy", hex: "#7a1f2b" },
-      { name: "Pink", hex: "#f4a6c0", sizes: ["S", "M", "L"] }
+      { name: "Arctic White", hex: "#f9f9f9", image: "images/hoodie/Front, Arctic White.jpg"},
+      { name: "Heather Grey", hex: "#c6c7c8", image: "images/zipHoodie/Front, Heather Grey.jpg" },
+      { name: "Jet Black", hex: "#1d1e1b", image: "images/zipHoodie/Front, Jet Black.jpg" },
+      { name: "Fire Red", hex: "#c1103b", image: "images/zipHoodie/Front, Fire Red.jpg" },
+      { name: "Caramel Toffee", hex: "#7c573a", image: "images/zipHoodie/Front, Caramel Toffee.jpg" },
+      { name: "Pumpkin Pie", hex: "#e28016", image: "images/zipHoodie/Front, Pumpkin Pie.jpg" },
+      { name: "Sun Yellow", hex: "#ffd900", image: "images/zipHoodie/Front, Sun Yellow.jpg" },
+      { name: "Combat Green", hex: "#383e32", image: "images/zipHoodie/Front, Combat Green.jpg" },
+      { name: "Earthy Green", hex: "#647359", image: "images/zipHoodie/Front, Earthy Green.jpg", sizes: ["S", "M", "L", "XL", "2XL"]},
+      { name: "Turquoise Surf", hex: "#00c4d8", image: "images/zipHoodie/Front, Turquoise Surf.jpg" },
+      { name: "Deep Sea Blue", hex: "#005071", image: "images/zipHoodie/Front, Deep Sea Blue.jpg" },
+      { name: "Cornflower Blue", hex: "#7499bc", image: "images/zipHoodie/Front, Cornflower Blue.jpg" },
+      { name: "Oxford Navy", hex: "#182a47", image: "images/zipHoodie/Front, Oxford Navy.jpg" },
+      { name: "Dusty Purple", hex: "#ad949e", image: "images/zipHoodie/Front, Dusty Purple.jpg", sizes: ["XS","S", "M", "L"]},
+      { name: "Purple", hex: "#512d7e", image: "images/zipHoodie/Front, Purple.jpg" },
+      { name: "Dusty Rose", hex: "#d3868a", image: "images/zipHoodie/Front, Dusty Rose.jpg" }
     ]
   },
   {
     id: "zipHoodie",
     name: "Zip Hoodie",
-    price: 46,
-    description: "Full zip with front pockets.",
+    price: 35,
+    description: "80% cotton 20% polyester DTF printed Zip Hoodie.",
     sizes: ["S", "M", "L", "XL", "2XL"],
     colours: [
       { name: "Arctic White", hex: "#f9f9f9", image: "images/zipHoodie/Front, Arctic White.jpg"},
@@ -83,52 +117,40 @@ const PRODUCTS = [
     ]
   },
   {
-    id: "tshirt",
-    name: "T-Shirt",
-    price: 14,
-    description: "Soft 100% cotton tee.",
-    sizes: ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
-    sizeSurcharge: { "2XL": 1, "3XL": 1 },
-    image: "images/Front 2, White.jpg",
+    id: "hat",
+    name: "Hat",
+    price: 18,
+    description: "60% cotton 40% acrylic Embroidered Hat.",
+    sizes: ["One size"],
     colours: [
-      { name: "White", hex: "#ffffff", image: "images/Front 2, White.png"},
-      { name: "Sport Grey", hex: "#cacaca" },
-      { name: "Dark Heather", hex: "#454545" },
-      { name: "Black", hex: "#000000" },
-      { name: "Red", hex: "#c62a32" },
-      { name: "Dark Chocolate", hex: "#31221d" },
-      { name: "Sand", hex: "#dcd2be" },
-      { name: "Orange", hex: "#ea5f22" },
-      { name: "Gold", hex: "#ffb81c" },
-      { name: "Military Green", hex: "#62664c" },
-      { name: "Light Blue", hex: "#d6e6f7", sizes: ["S", "L", "XL", "2XL"] },
-      { name: "Royal", hex: "#084f97" },
-      { name: "Navy", hex: "#1a2237" },
-      { name: "Purple", hex: "#3c214e" },
-      { name: "Light Pink", hex: "#fee0eb" },
-      { name: "Azalea", hex: "#ef8fbc" }
+      { name: "White", hex: "#ffffff", image: "images/hat/white.png" },
+      { name: "Dark Green", hex: "#334c3d", image: "images/hat/darkGreen.png" },
+      { name: "Dark Navy", hex: "#2b2c3f", image: "images/hat/darkNavy.png" },
+      { name: "Grey", hex: "#9a9a9a", image: "images/hat/grey.png" },
+      { name: "Black", hex: "#1a1616", image: "images/hat/black.png" },
+      { name: "Red", hex: "#c6142c", image: "images/hat/red.png" }
     ]
   },
   {
     id: "cap",
     name: "Cap",
-    price: 10,
-    description: "Adjustable strap, one size fits most.",
+    price: 20,
+    description: "100% cotton 6-panel Denim cap, Adjustable strap.",
     sizes: ["One size"],
     colours: [
-      { name: "Black", hex: "#1a1a1a" },
-      { name: "Navy", hex: "#1f2f54" },
-      { name: "White", hex: "#ffffff" },
-      { name: "Red", hex: "#c0262d" }
+      { name: "Black", hex: "#1a1616", image: "images/cap/black.png" },
+      { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.png" },
+      { name: "Blue", hex: "#668097", image: "images/cap/blue.png" }
     ]
   },
   {
     id: "mug",
     name: "Mug",
-    price: 8,
+    price: 8.50,
     description: "Printed Mug",
     sizes: ["330ml (11oz)", "440ml (15oz)"],
-    sizeSurcharge: {"440ml (15oz)": 4},
+    sizeSurcharge: {"440ml (15oz)": 3.5},
+    image: "images/mug/mug.jpg"
     colours: [
       { name: "White", hex: "#ffffff"}
     ]
