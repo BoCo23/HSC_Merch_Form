@@ -56,6 +56,7 @@ const PRODUCTS = [
     price: 15,
     description: "100% cotton DTF printed T-Shirt.",
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    sizeGuide: "sizeGuides/tshirtSizeGuide.jpg",
     colours: [
       { name: "Black", hex: "#000000", image: "images/tshirt/Front 2, Black.jpg" },
       { name: "White", hex: "#ffffff", image: "images/tshirt/Front 2, White.jpg"},
@@ -81,6 +82,7 @@ const PRODUCTS = [
     price: 28,
     description: "80% cotton 20% polyester DTF printed Hoodie.",
     sizes: ["XS","S", "M", "L", "XL", "2XL"],
+    sizeGuide: "sizeGuides/hoodieSizeGuide.jpg",
     colours: [
       { name: "Jet Black", hex: "#1d1e1b", image: "images/hoodie/Front, Jet Black.jpg" },
       { name: "Arctic White", hex: "#f9f9f9", image: "images/hoodie/Front, Arctic White.jpg"},
