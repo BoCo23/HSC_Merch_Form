@@ -8,7 +8,7 @@
 const CONFIG = {
   shopName: "Huddersfield Sailing Club Merch Order Form",
   intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
-  notice: "Order by the 10th December to receive your order before Christmas (On most items)",
+  notice: "Order by the 10th December to receive your order before Christmas",
   currency: "£",
 
   // Paste your Google Apps Script Web App URL here (README step 3).
@@ -120,6 +120,18 @@ const PRODUCTS = [
     ]
   },
   {
+    id: "mug",
+    name: "Mug",
+    price: 10, // £8.50
+    description: "Printed Mug",
+    sizes: ["330ml (11oz)", "440ml (15oz)"],
+    sizeSurcharge: {"440ml (15oz)": 3},  // £11.41
+    image: "images/mug/mug.jpg",
+    colours: [
+      { name: "White", hex: "#ffffff"}
+    ]
+  },
+  {
     id: "hat",
     name: "Hat",
     price: 18,// check these!!!! £19.21
@@ -144,18 +156,6 @@ const PRODUCTS = [
       { name: "Black", hex: "#1a1616", image: "images/cap/black.jpg", sizes: [] },
       { name: "Light Blue", hex: "#c9dddd", image: "images/cap/lightBlue.jpg", sizes: [] },
       { name: "Blue", hex: "#668097", image: "images/cap/blue.jpg", sizes: [] }
-    ]
-  },
-  {
-    id: "mug",
-    name: "Mug",
-    price: 10, // £8.50
-    description: "Printed Mug",
-    sizes: ["330ml (11oz)", "440ml (15oz)"],
-    sizeSurcharge: {"440ml (15oz)": 3},  // £11.41
-    image: "images/mug/mug.jpg",
-    colours: [
-      { name: "White", hex: "#ffffff"}
     ]
   },
   {
