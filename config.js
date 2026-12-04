@@ -77,7 +77,7 @@ const PRODUCTS = [
   {
     id: "jumper",
     name: "Jumper",
-    price: 30, // £31.34
+    price: 32, // £28.60
     description: "80% cotton 20% polyester DTG printed Jumper.",
     sizes: ["S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/jumperSizeGuide.jpg",
