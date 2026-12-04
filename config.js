@@ -7,7 +7,7 @@
 
 const CONFIG = {
   shopName: "HSC Merch Order Form",
-  intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
+  intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.\n\t\t\t Email hscmerch@mistero.net with any issues",
   notice: "Order by the 10th December to receive your order before Christmas",
   currency: "£",
 
