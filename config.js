@@ -6,7 +6,7 @@
 // ============================================================
 
 const CONFIG = {
-  shopName: "Huddersfield Sailing Club Merch Order Form",
+  shopName: "HSC Merch Order Form",
   intro: "Payment details will be emailed to you on completion of your order. Please pay ASAP, your order will not be placed until payment is received.",
   notice: "Order by the 10th December to receive your order before Christmas",
   currency: "£",
