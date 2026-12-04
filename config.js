@@ -82,9 +82,9 @@ const PRODUCTS = [
     sizes: ["S", "M", "L", "XL", "2XL"],
     sizeGuide: "sizeGuides/jumperSizeGuide.jpg",
     colours: [
+      { name: "Black", hex: "#000000", image: "images/jumper/black.jpg" },
       { name: "Heather Grey", hex: "#bababa", image: "images/jumper/grey.jpg" },
       { name: "Charcoal", hex: "#373737", image: "images/jumper/charcoal.jpg" },
-      { name: "Black", hex: "#000000", image: "images/jumper/black.jpg" },
       { name: "Oatmeal Heather", hex: "#f2f1e7", image: "images/jumper/Front, Oatmeal Heather.jpg" },
       { name: "Royal Blue", hex: "#024cd4", image: "images/jumper/Front, Royal Blue.jpg" },
       { name: "Navy", hex: "#121a2b", image: "images/jumper/Front, Navy.jpg" }
